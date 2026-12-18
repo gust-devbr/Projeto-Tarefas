@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minhas tarefas</title>
+    <link rel="stylesheet" href="../estilo.css" />
+  </head>
+  <body>
+    <main class="cartao">
+      <p class="etiqueta">Tarefas - Campo Maior 2026</p>
+      <h1>Olá, {{NOME}}!</h1>
+      <section class="resumo">
+        <div class="indicador">Total de Tarefas<strong>{{TOTAL}}</strong></div>
+        <div class="indicador">Concluídas<strong>{{CONCLUIDAS}}</strong></div>
+        <div class="indicador">Pendentes<strong>{{PENDENTES}}</strong></div>
+      </section>
+      <h2>Tarefas</h2>
+      <div class="tabela">
+        <table>
+          <thead>
+            <tr>
+              <th>Título</th>
+              <th>Prioridade</th>
+              <th>Concluída</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{TAREFAS}}
+          </tbody>
+        </table>
+      </div>
+      <a class="botao" href="/">Voltar ao login</a>
+    </main>
+  </body>
+</html>

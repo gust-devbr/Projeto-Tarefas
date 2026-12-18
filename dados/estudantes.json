@@ -1,0 +1,63 @@
+[
+  {
+    "matricula": "2026001",
+    "senha": "123456",
+    "nome": "Mariana Silva",
+    "tarefas": [
+      {
+        "titulo": "Fazer compras",
+        "concluida": false,
+        "prioridade": "alta"
+      },
+      {
+        "titulo": "Fazer atividades",
+        "concluida": true,
+        "prioridade": "media"
+      },
+      {
+        "titulo": "Levar cachorro ao veterinário",
+        "concluida": true,
+        "prioridade": "media"
+      }
+    ]
+  },
+  {
+    "matricula": "2026002",
+    "senha": "654321",
+    "nome": "Pedro Henrique",
+    "tarefas": [
+      {
+        "titulo": "Atividades escolar",
+        "concluida": true,
+        "prioridade": "baixa"
+      },
+      {
+        "titulo": "Seminário",
+        "concluida": false,
+        "prioridade": "alta"
+      },
+      {
+        "titulo": "Lavar louça",
+        "concluida": false,
+        "prioridade": "media"
+      }
+    ]
+  },
+  {
+    "matricula": "2026003",
+    "senha": "abc123",
+    "nome": "Ana Costa",
+    "tarefas": [
+      {
+        "titulo": "Fazer portifólio",
+        "concluida": false,
+        "prioridade": "alta"
+      },
+      {
+        "titulo": "Consertar vazamento",
+        "concluida": true,
+        "prioridade": "baixa"
+      }
+    ]
+  }
+]
