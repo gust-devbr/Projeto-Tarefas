@@ -122,6 +122,6 @@ const servidor = http.createServer((requisicao, resposta) => {
     resposta.end("Página não encontrada");
 });
 
-servidor.listen(3000, "127.0.0.1", () => {
-    console.log("Servidor iniciado em http://localhost:3000");
+servidor.listen(3000, "0.0.0.0", () => {
+    console.log(`Servidor iniciado na porta ${PORT}`);
 });
